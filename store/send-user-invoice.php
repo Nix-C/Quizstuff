@@ -33,6 +33,7 @@
             
             <!-- Payment instructions -->
             <p style="margin: 0 0 10px;">Please make the payment by check. We will contact you with more payment information and an updated invoice. <br> 
+                Prices can only be guaranteed for 30 days from any given invoice. <br>
                 If you have any questions, feel free to contact us at <strong>orders@quizstuff.com</strong>.
             </p>
         </div>
