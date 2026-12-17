@@ -53,7 +53,7 @@
         <p class="container-text">
           We can replace the pad cover with new material and sew all 4 sides (no
           glue for longer life). Cost is dependent on what needs to be done. A
-          proposal for costs will be sent for approval.
+          proposal for costs will be sent for approval. Prices can only be guaranteed for 30 days from any given invoice.
           <br /><br />
           <u>The cost is $80 per string</u>, shipping now added per string.
           Place orders now by clicking on the view and order products button.
