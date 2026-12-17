@@ -64,7 +64,7 @@
           <div class="downloads-container">
             <?php if ($x64InstallerData) : ?>
               <div class="download-card">
-                <h4>Windows 10, 11 (x64)</h4>
+                <h4>Windows 64-Bit (x64)</h4>
                 <img class="download-card--icon" src="/assets/images/windows.png" alt="Microsoft Windows icon." />
                 <a href="<?= $x64InstallerData->url ?>" class="button">Download &nbsp; <?= $x64InstallerData->version ?></a>
                 <?php if ($x64InstallerData->sha1sum) : ?>
@@ -80,7 +80,7 @@
             <?php endif ?>
             <?php if ($x86InstallerData) : ?>
               <div class="download-card">
-                <h4>Windows 7, 8 (x86)</h4>
+                <h4>Windows 32-Bit (x86)</h4>
                 <img class="download-card--icon" src="/assets/images/windows.png" alt="Microsoft Windows icon." />
                 <a href="<?= $x86InstallerData->url ?>" class="button">Download &nbsp; <?= $x86InstallerData->version ?></a>
                 <?php if ($x86InstallerData->sha1sum) : ?>
