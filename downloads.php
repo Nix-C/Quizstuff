@@ -32,14 +32,14 @@
       <div id="radial-2"></div>
     </div>
     <?php include 'header.php'; ?>
-    <main>
+    <main class="photo-page page-downloads">
       <section class="container">
         <h1 class="container-header">Purchase QuizMachine</h1>
         <p class="container-text">
           To unlock all features of QuizMachine, you'll need to purchase a user key. This includes a lifetime of free upgrades!
         </p>
         <p>Not ready to buy? Download a version of QuizMachine to try with limited functionality.</p>
-        <div class="downloads-container">
+        <div class="purchase-key-action">
           <img class="download-card--icon--small" src="/assets/images/windows.png" alt="Microsoft Windows icon." />
           <?php
           // <!-- <p>or</p> -->
@@ -47,14 +47,8 @@
           // <!-- <p>or</p> -->
           // <img class="download-card--icon--small" src="/assets/images/raspberry-pi.svg" alt="Raspberry Pi icon." />
           ?>
+          <a href="/store/order-form.php" class="button">Purchase Key</a>
         </div>
-
-        <a
-          href="/store/order-form.php"
-          class="button"
-        >
-        Purchase Key 
-        </a>
         
       </section>
 
@@ -87,7 +81,7 @@
                   <button class="copy--sha1" data-sha1="<?= $x86InstallerData->sha1sum ?>"><img class="icon" src="/assets/images/copy.svg" />Copy SHA1 Hash</button>
                 <?php endif ?>
                 <small>
-                  <a class="download-card--link" href="assets\downloads\QuizMachine Documentation v.5.0.0.pdf">
+                  <a class="download-card--link" href="/assets/downloads/QuizMachine Documentation v.5.0.0.pdf">
                     <img class="download-card--icon--inline" src="/assets/images/pdf-file.png" alt="PDF icon." />
                     Download PDF Manual
                   </a>
@@ -95,12 +89,12 @@
               </div>
             <?php endif ?>
           </div>
-          <div class="download-card" style="margin-top:5em; ">
+          <div class="download-card download-help-card">
             <svg style="fill:white; stroke:white; height: 2em; border-radius: 100%; box-shadow: 0 0 0px 2px white; margin: 5px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M224 224C224 171 267 128 320 128C373 128 416 171 416 224C416 266.7 388.1 302.9 349.5 315.4C321.1 324.6 288 350.7 288 392L288 416C288 433.7 302.3 448 320 448C337.7 448 352 433.7 352 416L352 392C352 390.3 352.6 387.9 355.5 384.7C358.5 381.4 363.4 378.2 369.2 376.3C433.5 355.6 480 295.3 480 224C480 135.6 408.4 64 320 64C231.6 64 160 135.6 160 224C160 241.7 174.3 256 192 256C209.7 256 224 241.7 224 224zM320 576C342.1 576 360 558.1 360 536C360 513.9 342.1 496 320 496C297.9 496 280 513.9 280 536C280 558.1 297.9 576 320 576z"/></svg> 
-            <p style="margin-top: 5px; font-size: 1.2em">
+            <p class="download-help-title">
               How do I check my Windows version?
             </p>
-            <ol style="margin-top:0px;">
+            <ol class="download-help-steps">
               <li>Select Start and then select Settings > System > About.
               <li>Under "Device Info", look for the value next to "System Type".
             </ol>

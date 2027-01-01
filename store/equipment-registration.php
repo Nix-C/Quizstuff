@@ -163,7 +163,7 @@
       <div id="radial-2"></div>
     </div>
     <?php include '../header.php'; ?>
-    <main>
+    <main class="photo-page page-registration">
       <section class="container">
         <h1>Equipment Registration</h1>
         <hr>

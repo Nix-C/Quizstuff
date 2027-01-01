@@ -12,7 +12,7 @@
     </div>
     <?php include 'header.php'; ?>
 
-    <main>
+    <main class="photo-page page-contact">
       <section class="container">
         <h1 class="container-header">Contact Us</h1>
         <p style="max-width: 600px; text-align: center;">Need help with placing an order?<br>Have questions about equipment?<br>Let us help!</p>
