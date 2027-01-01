@@ -67,7 +67,7 @@
       <div id="radial-2"></div>
     </div>
     <?php include '../header.php'; ?>
-    <main>
+    <main class="photo-page page-order-form">
       <section class="container">
       <h1>Order Form</h1>
         <form id="order-form">

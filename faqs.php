@@ -10,7 +10,7 @@
       <div id="radial-2"></div>
     </div>
     <?php include 'header.php'; ?>
-    <main>
+    <main class="photo-page page-faqs">
       <section class="container">
         <h1 class="container-header">OK, how does this all work?</h1>
 
@@ -21,6 +21,11 @@
           PCMCIA or Express (34mm or 44mm) port is needed for the parallel
           Interface Box. See the notes below for specific computer requirements.
           <br /><br />
+          <img
+            id="HIW"
+            src="/assets/images/HIW.gif"
+            alt="Hardware diagram."
+          />
           USB to Parallel converter cables (such as from Radio Shack) will not
           work so do not waste your time. Neither will serial to parallel
           cables.
@@ -47,8 +52,6 @@
           The <u>free 30 day trial</u> version may also be used for training and
           practice with QMServer. See the download section for the User Manual.
         </p>
-
-        <img id="HIW" src="/assets/images/HIW.gif" alt="Hardware diagram." />
 
         <a
           href="/store/order-form.php"
